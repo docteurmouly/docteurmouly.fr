@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Honoraires — Dr Philippe Mouly, Médecin du Sport Mougins</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;font-weight:400;line-height:1.7;color:#1e2d3d;background:#fff}
+a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;display:block}
+.nav-wrap{background:#fff;border-bottom:1px solid #e8ecef;position:sticky;top:0;z-index:100}
+.nav-inner{max-width:1180px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-logo{display:flex;flex-direction:column;line-height:1.2}
+.nav-logo strong{font-size:.95rem;font-weight:700;color:#1e2d3d;letter-spacing:-.01em}
+.nav-logo span{font-size:.68rem;color:#6b7c8f;font-weight:400}
+.nav-links{display:flex;align-items:center}
+.nav-links>li>a,.nav-links>li>button{display:flex;align-items:center;gap:.2rem;height:64px;padding:0 .9rem;font-size:.82rem;font-weight:500;color:#4a5568;border:none;background:none;cursor:pointer;font-family:inherit;white-space:nowrap;transition:color .18s}
+.nav-links>li>a:hover,.nav-links>li>button:hover,.nav-links>li>a.active{color:#0073e6}
+.drop{position:relative}
+.drop-menu{display:none;position:absolute;top:64px;left:0;background:#fff;min-width:220px;border:1px solid #e8ecef;border-top:2px solid #0073e6;box-shadow:0 8px 24px rgba(0,0,0,.08);z-index:200}
+.drop:hover .drop-menu{display:block}
+.drop-menu a{display:block;padding:.6rem 1.2rem;font-size:.82rem;color:#4a5568;border-bottom:1px solid #f0f2f4;transition:background .15s,color .15s}
+.drop-menu a:last-child{border:none}
+.drop-menu a:hover{background:#f5f8ff;color:#0073e6}
+.nav-rdv{margin-left:.6rem;background:#0073e6;color:#fff!important;border-radius:4px;padding:0 1.1rem!important;height:36px!important;line-height:36px!important;display:inline-flex!important;align-items:center!important;font-size:.8rem!important;font-weight:600!important;transition:background .18s!important}
+.nav-rdv:hover{background:#0060c7!important}
+.burger{display:none;flex-direction:column;gap:4px;background:none;border:none;cursor:pointer;padding:.5rem}
+.burger span{display:block;width:20px;height:1.5px;background:#1e2d3d}
+.hero{background:#1e2d3d;color:#fff;padding:5rem 2rem 4.5rem}
+.hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:5rem;align-items:center}
+.hero-tag{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5aadff;margin-bottom:1rem}
+.hero h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.12;letter-spacing:-.02em;margin-bottom:1.2rem}
+.hero-sub{font-size:.93rem;color:rgba(255,255,255,.62);line-height:1.85;max-width:440px;margin-bottom:2.2rem}
+.btn-primary{display:inline-flex;align-items:center;background:#0073e6;color:#fff;padding:.75rem 1.6rem;border-radius:4px;font-size:.82rem;font-weight:600;transition:background .18s}
+.btn-primary:hover{background:#0060c7}
+.btn-ghost{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75);padding:.75rem 1.6rem;border-radius:4px;font-size:.82rem;font-weight:500;transition:all .18s}
+.btn-ghost:hover{border-color:rgba(255,255,255,.55);color:#fff}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.info-panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);border-radius:6px;padding:1.8rem}
+.info-item{display:flex;gap:.9rem;align-items:flex-start;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.info-item:first-child{padding-top:0}
+.info-item:last-child{border:none;padding-bottom:0}
+.info-icon{width:30px;height:30px;background:rgba(0,115,230,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;flex-shrink:0}
+.info-label{font-size:.6rem;text-transform:uppercase;letter-spacing:.12em;color:#5aadff;font-weight:600;margin-bottom:.15rem}
+.info-val{font-size:.84rem;color:rgba(255,255,255,.72);line-height:1.55}
+.info-val a{color:#5aadff}
+section{padding:5rem 2rem}
+.sec-inner{max-width:1180px;margin:0 auto}
+.sec-tag{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0073e6;margin-bottom:.6rem}
+h2.sec-title{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:#1e2d3d;line-height:1.2;letter-spacing:-.02em;margin-bottom:.8rem}
+.sec-desc{font-size:.9rem;color:#6b7c8f;max-width:540px;line-height:1.85;margin-bottom:2.8rem}
+.bg-light{background:#f7f9fc}
+.bg-dark{background:#1e2d3d;color:#fff}
+.bg-dark h2.sec-title{color:#fff}
+.bg-dark .sec-desc{color:rgba(255,255,255,.5)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.tcard{background:#fff;border:1px solid #e8ecef;border-radius:6px;padding:1.8rem;display:block;color:#1e2d3d;transition:border-color .18s,box-shadow .18s}
+.tcard:hover{border-color:#0073e6;box-shadow:0 4px 20px rgba(0,115,230,.09)}
+.tcard-ico{font-size:1.3rem;margin-bottom:1rem}
+.tcard h3{font-size:.98rem;font-weight:700;color:#1e2d3d;margin-bottom:.45rem}
+.tcard p{font-size:.84rem;color:#6b7c8f;line-height:1.75;margin-bottom:.9rem}
+.tcard-more{font-size:.74rem;font-weight:600;color:#0073e6}
+.tcard-dark{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+.tcard-dark h3{color:#fff}
+.tcard-dark p{color:rgba(255,255,255,.5)}
+.zcard{background:#fff;border:1px solid #e8ecef;border-radius:6px;padding:1.1rem;text-align:center;display:block;color:#1e2d3d;transition:all .18s}
+.zcard:hover{background:#0073e6;border-color:#0073e6;color:#fff}
+.zcard:hover .zico{color:#fff}
+.zico{font-size:1.4rem;display:block;margin-bottom:.35rem;color:#1e2d3d;transition:color .18s}
+.zname{font-size:.82rem;font-weight:600}
+.page-hero{background:#1e2d3d;color:#fff;padding:3.5rem 2rem 3rem}
+.phi{max-width:1180px;margin:0 auto}
+.phi-tag{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5aadff;margin-bottom:.6rem}
+.phi h1{font-size:clamp(1.7rem,3.5vw,2.5rem);font-weight:700;line-height:1.18;letter-spacing:-.02em;margin-bottom:.7rem}
+.phi-lead{font-size:.9rem;color:rgba(255,255,255,.58);max-width:580px;line-height:1.85}
+.pw{padding:4rem 2rem;max-width:800px;margin:0 auto}
+.pw h2{font-size:1.35rem;font-weight:700;color:#1e2d3d;margin:2.5rem 0 .7rem;padding-top:2.5rem;border-top:1px solid #e8ecef;letter-spacing:-.01em}
+.pw h2:first-child{margin-top:0;padding-top:0;border:none}
+.pw h3{font-size:1.05rem;font-weight:700;color:#1e2d3d;margin:1.8rem 0 .55rem}
+.pw p{font-size:.9rem;color:#3d4f61;line-height:1.9;margin-bottom:.95rem}
+.pw ul,.pw ol{margin:1rem 0 1.2rem 1.1rem}
+.pw li{font-size:.9rem;color:#3d4f61;line-height:1.75;margin-bottom:.3rem;list-style:disc}
+.pw ol li{list-style:decimal}
+.pw strong{color:#1e2d3d;font-weight:600}
+.pw a{color:#0073e6;border-bottom:1px solid rgba(0,115,230,.22);transition:border-color .15s}
+.pw a:hover{border-color:#0073e6}
+.nb{background:#f0f6ff;border-left:3px solid #0073e6;border-radius:0 4px 4px 0;padding:1rem 1.2rem;margin:1.2rem 0}
+.nb p{margin:0;font-size:.88rem;color:#1a3a6e}
+.wb{background:#fff8f0;border-left:3px solid #f59e0b;border-radius:0 4px 4px 0;padding:1rem 1.2rem;margin:1.2rem 0}
+.wb p{margin:0;font-size:.88rem;color:#92400e}
+.rdv-box{margin-top:3rem;background:#f0f6ff;border-radius:6px;padding:2rem;text-align:center;border:1px solid #d0e4fa}
+.rdv-box p{font-size:.88rem;color:#4a6285;margin-bottom:1rem}
+.ft{width:100%;border-collapse:collapse;margin:1.2rem 0}
+.ft th{background:#1e2d3d;color:#fff;text-align:left;padding:.65rem 1rem;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.ft td{padding:.65rem 1rem;color:#3d4f61;border-bottom:1px solid #e8ecef;font-size:.88rem}
+.ft tr:hover td{background:#f7f9fc}
+.fp{font-weight:700;color:#1e2d3d;font-size:.95rem}
+.tl-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.tl-lbl{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0073e6;margin-bottom:1.5rem;display:flex;align-items:center;gap:.6rem}
+.tl-lbl::after{content:'';flex:1;height:1px;background:#e8ecef}
+.tl{position:relative;padding-left:1.8rem}
+.tl::before{content:'';position:absolute;left:0;top:4px;bottom:4px;width:1px;background:#e8ecef}
+.tl-y{font-size:1.15rem;font-weight:700;color:#1e2d3d;margin:2rem 0 .45rem;position:relative}
+.tl-y:first-child{margin-top:0}
+.tl-y::before{content:'';position:absolute;left:-2.1rem;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:#0073e6}
+.tl-i{font-size:.84rem;color:#6b7c8f;padding:.38rem 0;border-bottom:1px solid #f0f2f4;line-height:1.55}
+.tl-i:last-child{border:none}
+.tl-i strong{display:block;color:#1e2d3d;font-weight:600;font-size:.84rem}
+.li{display:flex;gap:.9rem;align-items:flex-start;margin-bottom:1.5rem}
+.lic{width:34px;height:34px;background:rgba(0,115,230,.14);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+.li strong{display:block;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5aadff;margin-bottom:.15rem}
+.li p{font-size:.85rem;color:rgba(255,255,255,.65);line-height:1.6}
+.mbtn{display:inline-block;margin-top:1rem;padding:.6rem 1.2rem;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.75);border-radius:4px;font-size:.78rem;font-weight:500;transition:all .18s}
+.mbtn:hover{border-color:rgba(255,255,255,.55);color:#fff}
+footer{background:#111d2b;color:rgba(255,255,255,.45);padding:3rem 2rem 1.5rem}
+.fi{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.07)}
+.fb strong{display:block;font-size:.92rem;font-weight:700;color:#fff;margin-bottom:.2rem}
+.fb em{display:block;font-size:.7rem;color:#0073e6;letter-spacing:.06em;text-transform:uppercase;font-style:normal;margin-bottom:.8rem}
+.fb p{font-size:.8rem;line-height:1.75;margin-bottom:.8rem}
+.fb .rp{font-size:.66rem;color:rgba(255,255,255,.2)}
+.fc h4{font-size:.64rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:.9rem}
+.fc ul{display:flex;flex-direction:column;gap:.35rem}
+.fc a{font-size:.82rem;color:rgba(255,255,255,.42);transition:color .15s}
+.fc a:hover{color:#0073e6}
+.fbot{max-width:1180px;margin:1.5rem auto 0;display:flex;align-items:center;justify-content:space-between;font-size:.7rem;color:rgba(255,255,255,.2);flex-wrap:wrap;gap:.4rem}
+@media(max-width:900px){.hero-inner,.grid-2,.tl-grid{grid-template-columns:1fr;gap:2.5rem}.hero{padding:3.5rem 1.5rem}.grid-3{grid-template-columns:1fr 1fr}.grid-4{grid-template-columns:repeat(3,1fr)}.fi{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.nav-links{display:none}.nav-links.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid #e8ecef;padding:.5rem 0;z-index:200;box-shadow:0 8px 20px rgba(0,0,0,.08)}.nav-links.open>li>a,.nav-links.open>li>button{height:auto;padding:.8rem 1.5rem;width:100%;justify-content:flex-start}.drop-menu{position:static;box-shadow:none;border-top:none;border-left:none;border-right:none;background:#f7f9fc}.burger{display:flex}.grid-3,.grid-2,.hero-inner,.tl-grid{grid-template-columns:1fr}.grid-4{grid-template-columns:1fr 1fr}section{padding:3.5rem 1.5rem}.fi{grid-template-columns:1fr}}
+</style></head>
+<body>
+<div class="nav-wrap"><div class="nav-inner">
+<a href="index.html" class="nav-logo"><strong>Dr Philippe Mouly</strong><span>Médecine du Sport — Mougins</span></a>
+<button class="burger" id="bgr" aria-label="Menu"><span></span><span></span><span></span></button>
+<ul class="nav-links" id="navlinks"><li><a href="index.html">Accueil</a></li>
+<li><a href="formations.html">Formations</a></li>
+<li class="drop"><button>Traitements ▾</button><ul class="drop-menu">
+<li><a href="cortisone.html">Infiltration cortisonée</a></li>
+<li><a href="prp.html">PRP – Plasma Riche en Plaquettes</a></li>
+<li><a href="dextrose.html">Dextrose / Prolothérapie</a></li>
+<li><a href="hydrodissection.html">Hydrodissection nerveuse</a></li>
+<li><a href="bmac.html">Concentré de moelle osseuse (BMAc)</a></li>
+</ul></li>
+<li class="drop"><button>Zones ▾</button><ul class="drop-menu">
+<li><a href="epaule.html">Épaule</a></li><li><a href="coude.html">Coude</a></li>
+<li><a href="poignet.html">Poignet</a></li><li><a href="main.html">Main</a></li>
+<li><a href="rachis.html">Rachis</a></li><li><a href="hanche.html">Hanche &amp; Cuisse</a></li>
+<li><a href="genou.html">Genou</a></li><li><a href="cheville.html">Cheville</a></li>
+<li><a href="pied.html">Pied</a></li>
+</ul></li>
+<li><a href="honoraires.html" class="active">Honoraires</a></li>
+<li><a href="alimentation.html">Alimentation</a></li>
+<li><a href="histoire.html">Histoire</a></li>
+<li><a href="https://www.doctolib.fr/medecin-du-sport/le-cannet/philippe-mouly" target="_blank" rel="noopener" class="nav-rdv">Prendre RDV</a></li></ul>
+</div></div>
+<script>document.getElementById('bgr').addEventListener('click',function(){document.getElementById('navlinks').classList.toggle('open')});</script>
+<main><div class="page-hero"><div class="phi"><div class="phi-tag">Tarifs</div><h1>Honoraires</h1><p class="phi-lead">Médecin conventionné secteur 2 sans OPTAM. Tiers payant sécurité sociale disponible. Tarifs communiqués à titre indicatif.</p></div></div>
+<div class="pw" style="max-width:900px;margin:0 auto;padding:4rem 2rem">
+<h2>Tarifs indicatifs</h2>
+<table class="ft">
+<thead><tr><th>Acte</th><th>Tarif indicatif</th></tr></thead>
+<tbody>
+<tr><td>Consultation (à partir de)</td><td><span class="fp">120 €</span></td></tr>
+<tr><td>Supplément échographie</td><td><span class="fp">+ 40 €</span></td></tr>
+<tr><td>ECG / Certificat médical</td><td><span class="fp">+ 40 €</span></td></tr>
+<tr><td>Radiographie</td><td><span class="fp">30 € – 60 €</span></td></tr>
+<tr><td>Supplément acide hyaluronique (par dose)</td><td><span class="fp">+ 70 €</span></td></tr>
+<tr><td>Infiltration écho-guidée</td><td><span class="fp">100 € – 200 €</span></td></tr>
+<tr><td>PRP – Plasma Riche en Plaquettes (à partir de)</td><td><span class="fp">300 €</span></td></tr>
+</tbody>
+</table>
+<div class="wb"><p>⚠️ <strong>L'acide hyaluronique et le PRP ne sont pas remboursés par la Sécurité Sociale</strong> (pas de carte vitale). Il en est de même pour les certificats médicaux sportifs.</p></div>
+<h2>Exemples de séances</h2>
+<table class="ft">
+<thead><tr><th>Type de séance</th><th>Tarif</th></tr></thead>
+<tbody>
+<tr><td>Consultation avec échographie articulaire</td><td><span class="fp">143,52 €</span></td></tr>
+<tr><td>Ponction d'épanchement du genou avec infiltration</td><td><span class="fp">196,73 €</span></td></tr>
+<tr><td>Ponction de calcification d'épaule (écho + radio)</td><td><span class="fp">282,44 €</span></td></tr>
+</tbody>
+</table>
+<p>Ces montants sont modulables à la hausse selon vos exigences au cours de la séance, le nombre de motifs, l'utilisation d'acide hyaluronique, etc.</p>
+<h2>Conventionnement et remboursements</h2>
+<p>Le Dr Mouly est <strong>conventionné secteur 2 sans OPTAM</strong>. Le tiers payant sécurité sociale est appliqué : vous n'avancez pas la base de remboursement (70 % du tarif secteur 1). La somme réglée correspond au ticket modérateur et au dépassement d'honoraires.</p>
+<h3>Base de remboursement Sécurité Sociale</h3>
+<table class="ft">
+<thead><tr><th>Acte</th><th>Base remboursement SS</th></tr></thead>
+<tbody>
+<tr><td>Avis médical</td><td><span class="fp">60 €</span></td></tr>
+<tr><td>Échographie articulaire</td><td><span class="fp">37,80 €</span></td></tr>
+<tr><td>Radiographie lombaire</td><td><span class="fp">40,60 €</span></td></tr>
+<tr><td>Ponction de collection calcique d'épaule</td><td><span class="fp">60,30 €</span></td></tr>
+<tr><td>Ponction de genou</td><td><span class="fp">47,08 €</span></td></tr>
+<tr><td>Ténotomie par voie transcutanée</td><td><span class="fp">64,16 €</span></td></tr>
+</tbody>
+</table>
+<div class="nb"><p><strong>Dépassements :</strong> Le taux de dépassement moyen est de 300 % de la base SS. Vous pouvez demander un devis avant la réalisation des soins pour connaître votre reste à charge après intervention de votre mutuelle.</p></div>
+<h3>Points importants</h3>
+<ul>
+<li>La SECU ne prend en charge que le <strong>premier acte</strong> et la moitié du second.</li>
+<li>La SECU ne prend <strong>pas en charge</strong> la consultation si un geste technique (échographie) est réalisé le même jour.</li>
+<li>Si votre mutuelle est "100%", cela correspond à un remboursement de 30 % de la base SS secteur 1.</li>
+<li>Un dépassement est possible en cas d'ALD, invalidité ou accident du travail (AT).</li>
+</ul>
+<p style="margin-top:1.5rem;font-size:.82rem;color:#9aabb8">Ces honoraires sont communiqués à titre indicatif par le praticien. Ils peuvent varier selon le temps passé, le nombre et le type de soins finalement réalisés. Vous pouvez demander un devis pour votre mutuelle avant la réalisation des soins.</p>
+</div></main>
+<footer>
+<div class="fi">
+<div class="fb"><strong>Dr Philippe Mouly</strong><em>Médecine &amp; Traumatologie du Sport — Mougins</em>
+<p>Cabinet spécialisé en médecine et traumatologie du sport, échographie interventionnelle et orthobiologie. Accessible PMR.</p>
+<div class="rp">RPPS : 10100395630 &nbsp;|&nbsp; AM : 061755542 &nbsp;|&nbsp; SIRET : 89401807600022</div>
+</div>
+<div class="fc"><h4>Navigation</h4><ul>
+<li><a href="formations.html">Formations</a></li><li><a href="honoraires.html">Honoraires</a></li>
+<li><a href="prp.html">PRP</a></li><li><a href="cortisone.html">Infiltrations</a></li>
+<li><a href="histoire.html">Histoire</a></li></ul></div>
+<div class="fc"><h4>Contact</h4><ul>
+<li><a href="https://www.doctolib.fr/medecin-du-sport/le-cannet/philippe-mouly" target="_blank">Prendre RDV (Doctolib)</a></li>
+<li><a href="mailto:melanie@docteurmouly.fr">melanie@docteurmouly.fr</a></li>
+<li style="color:rgba(255,255,255,.22);font-size:.78rem;line-height:1.65;margin-top:.3rem">673 Chemin de l'Hubac<br>Résidence les Fresnes C3<br>06250 Mougins</li>
+</ul></div>
+</div>
+<div class="fbot">
+<span>&copy; 2025 Dr Philippe Mouly.</span>
+<span>Urgences : <strong style="color:rgba(255,255,255,.3)">112</strong></span>
+</div>
+</footer>
+</body></html>
